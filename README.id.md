@@ -107,5 +107,5 @@ Rahasia hanya ada di `.env` (diabaikan git). Jika token atau password pernah ter
 
 ## Lisensi
 
-LISENSI [MIT](/home/romy/Projects/livinglab/Romyadhy/LICENSE)
+LISENSI [MIT](LICENSE.md)
 
