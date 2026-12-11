@@ -105,4 +105,4 @@ Secrets live in `.env` only (git-ignored). If a token or password was ever commi
 
 ## License
 
-[MIT LICENSE](/home/romy/Projects/livinglab/Romyadhy/LICENSE)
+[MIT LICENSE](/LICENSE.md)
