@@ -86,16 +86,16 @@ Full Pi setup (systemd, autostart, backups): [docs/deployment.md](docs/deploymen
 | [onboarding.md](docs/onboarding.md) | "Clone → running" checklist for new contributors |
 
 ---
-
-## Project status
-
-- [x] Repository structure and documentation
-- [x] Data logger implementation (`services/data-logger/dataSave.py`)
-- [x] Telegram bot implementation (`services/telegram-bot/telegrambot.py`)
-- [x] Firmware source added (`firmware/esp32-sensor-node`, `firmware/esp32-relay`, `firmware/wemos-gateway`)
-- [ ] End-to-end demo verified
-
----
+<!---->
+<!-- ## Project status -->
+<!---->
+<!-- - [x] Repository structure and documentation -->
+<!-- - [x] Data logger implementation (`services/data-logger/dataSave.py`) -->
+<!-- - [x] Telegram bot implementation (`services/telegram-bot/telegrambot.py`) -->
+<!-- - [x] Firmware source added (`firmware/esp32-sensor-node`, `firmware/esp32-relay`, `firmware/wemos-gateway`) -->
+<!-- - [ ] End-to-end demo verified -->
+<!---->
+<!-- --- -->
 
 ## Security
 
@@ -105,4 +105,4 @@ Secrets live in `.env` only (git-ignored). If a token or password was ever commi
 
 ## License
 
-TODO: choose a license (MIT is a common choice for lab projects) and add `LICENSE`.
+[MIT LICENSE](/home/romy/Projects/livinglab/Romyadhy/LICENSE)

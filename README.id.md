@@ -89,15 +89,15 @@ Panduan lengkap Raspberry Pi (systemd, autostart, backup): [docs/deployment.id.m
 
 ---
 
-## Status proyek
-
-- [x] Struktur repositori dan dokumentasi
-- [x] Implementasi data logger (`services/data-logger/dataSave.py`)
-- [x] Implementasi Telegram bot (`services/telegram-bot/telegrambot.py`)
-- [x] Source firmware dimasukkan (`firmware/esp32-sensor-node`, `firmware/esp32-relay`, `firmware/wemos-gateway`)
-- [ ] Demo end-to-end terverifikasi
-
----
+<!-- ## Status proyek -->
+<!---->
+<!-- - [x] Struktur repositori dan dokumentasi -->
+<!-- - [x] Implementasi data logger (`services/data-logger/dataSave.py`) -->
+<!-- - [x] Implementasi Telegram bot (`services/telegram-bot/telegrambot.py`) -->
+<!-- - [x] Source firmware dimasukkan (`firmware/esp32-sensor-node`, `firmware/esp32-relay`, `firmware/wemos-gateway`) -->
+<!-- - [ ] Demo end-to-end terverifikasi -->
+<!---->
+<!-- --- -->
 
 ## Keamanan
 
@@ -107,4 +107,5 @@ Rahasia hanya ada di `.env` (diabaikan git). Jika token atau password pernah ter
 
 ## Lisensi
 
-TODO: pilih lisensi (MIT umum dipakai untuk proyek lab) dan tambahkan file `LICENSE`.
+LISENSI [MIT](/home/romy/Projects/livinglab/Romyadhy/LICENSE)
+
